@@ -1,0 +1,4 @@
+interface:
+  display_name: "在浙学课程助手"
+  short_description: "逐节核对在浙学视频观看记录，处理章节测验和课程讨论，支持中断后续学"
+  default_prompt: "用 $zjooc-study 打开我提供的课程，核对学习记录并从第一节未完成的视频继续。"
