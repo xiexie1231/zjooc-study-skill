@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.log
+*.err
+*.zip
+.env
+browser-profiles/
+*.session
+*.har
+*.png
+*.jpg
